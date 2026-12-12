@@ -13,11 +13,19 @@
       "prompt": [
         {
           "type": "text",
-          "text": "問1　function1とfunction2が同じ値を返すよう、a,bに入れる組合せを選べ。n,mは正の整数でmはnより10以上大きい。"
+          "text": "問１ 次のプログラム中の a と b に入れる正しい答えの組合せを，解答群の中から選べ。"
+        },
+        {
+          "type": "text",
+          "text": "関数function1が受け取る引数と，関数function2が受け取る引数とが同じとき，二つの関数は同じ値を返す。ここで，引数nと引数mは正の整数であり，引数mは引数nよりも10以上大きい数とする。"
         },
         {
           "type": "code",
-          "text": "function1(n,m):\n count←0\n for(iをnからmまで1ずつ増やす)\n  if(i mod 4が0) count←count+1 endif\n endfor\n return count\nfunction2(n,m):\n count←0; tempN←n\n for(a)\n  if(tempN mod 4が0) 繰返し終了 endif\n  tempN←tempN+1\n endfor\n for(b) count←count+1 endfor\n return count"
+          "text": "○整数型: function1(整数型: n, 整数型: m)\n    整数型: count ← 0\n    整数型: i\n    for (iをnからmまで1ずつ増やす)\n        if ((i mod 4)が0と等しい)\n            count ← count ＋ 1\n        endif\n    endfor\n    return count\n\n○整数型: function2(整数型: n, 整数型: m)\n    整数型: count ← 0\n    整数型: tempN ← n\n    整数型: i, j\n    for (a)\n        if ((tempN mod 4)が0と等しい)\n            繰返し処理を終了する\n        endif\n        tempN ← tempN ＋ 1\n    endfor\n    for (b)\n        count ← count ＋ 1\n    endfor\n    return count"
+        },
+        {
+          "type": "text",
+          "text": "解答群"
         }
       ],
       "choices": [
@@ -26,8 +34,8 @@
           "label": "ア",
           "content": [
             {
-              "type": "text",
-              "text": "iを1から2まで増やす／jをnからmまでtempNずつ"
+              "type": "code",
+              "text": "a: iを1から2まで1ずつ増やす\nb: jをnから始めてmを超えない範囲でtempNずつ増やす"
             }
           ]
         },
@@ -36,8 +44,8 @@
           "label": "イ",
           "content": [
             {
-              "type": "text",
-              "text": "iを1から2まで増やす／jをtempNからmまで1ずつ"
+              "type": "code",
+              "text": "a: iを1から2まで1ずつ増やす\nb: jをtempNからmまで1ずつ増やす"
             }
           ]
         },
@@ -46,8 +54,8 @@
           "label": "ウ",
           "content": [
             {
-              "type": "text",
-              "text": "iを1から2まで増やす／jをtempNからmまで4ずつ"
+              "type": "code",
+              "text": "a: iを1から2まで1ずつ増やす\nb: jをtempNから始めてmを超えない範囲で4ずつ増やす"
             }
           ]
         },
@@ -56,8 +64,8 @@
           "label": "エ",
           "content": [
             {
-              "type": "text",
-              "text": "iを1から3まで増やす／jをnからmまでtempNずつ"
+              "type": "code",
+              "text": "a: iを1から3まで1ずつ増やす\nb: jをnから始めてmを超えない範囲でtempNずつ増やす"
             }
           ]
         },
@@ -66,8 +74,8 @@
           "label": "オ",
           "content": [
             {
-              "type": "text",
-              "text": "iを1から3まで増やす／jをtempNからmまで1ずつ"
+              "type": "code",
+              "text": "a: iを1から3まで1ずつ増やす\nb: jをtempNからmまで1ずつ増やす"
             }
           ]
         },
@@ -76,8 +84,8 @@
           "label": "カ",
           "content": [
             {
-              "type": "text",
-              "text": "iを1から3まで増やす／jをtempNからmまで4ずつ"
+              "type": "code",
+              "text": "a: iを1から3まで1ずつ増やす\nb: jをtempNから始めてmを超えない範囲で4ずつ増やす"
             }
           ]
         }
@@ -98,8 +106,7 @@
         "type": "official",
         "label": "出典：IPA「令和7年度 基本情報技術者試験 科目B 公開問題」問1／「解答例」問1",
         "answerSource": "IPA 公開解答例",
-        "explanationSource": "FE Study作成",
-        "modificationNote": "設問文・プログラム・選択肢をUI向けに短縮・要約しています。原文ではありません。"
+        "explanationSource": "FE Study作成"
       },
       "examYear": "令和7年度",
       "syllabus": [
@@ -119,11 +126,23 @@
       "prompt": [
         {
           "type": "text",
-          "text": "問2　1円玉、5円玉、10円玉でn円を作る組合せを数えるwhile条件を選べ。"
+          "text": "問２ 次のプログラム中の □ に入れる正しい答えを，解答群の中から選べ。"
+        },
+        {
+          "type": "text",
+          "text": "関数 change は，10 より大きい整数を引数 n で受け取り，1 円玉，5 円玉，10 円玉を使ってちょうどn円にする組合せの総数を返す。"
+        },
+        {
+          "type": "text",
+          "text": "例えば，12 円にする組合せは，次のように数えられる。10 円玉を使わない場合には，1円玉と5円玉だけでちょうど12円にすることになる。その組合せは，使える5円玉の枚数が 0 以上 (12 ÷ 5 の商) 以下なので，(12 ÷ 5 の商) ＋ 1 ＝ 3 通りある。同様に，10円玉を1枚使う場合には，1円玉と5円玉だけでちょうど2円にすることになり，その組合せは (2 ÷ 5 の商) ＋ 1 ＝ 1 通りある。10 円玉を 2 枚以上使う組合せはない。よって，1 円玉，5 円玉，10 円玉を使ってちょうど 12 円にする組合せは，3 ＋ 1 ＝ 4通りである。"
         },
         {
           "type": "code",
-          "text": "count←0; rest←n\nwhile（［ ］）\n count←count+(rest÷5の商)+1\n rest←rest−10\nendwhile"
+          "text": "○整数型: change(整数型: n)\n    整数型: count ← 0\n    整数型: rest ← n\n    while (□)\n        count ← count ＋ (rest ÷ 5 の商) ＋ 1\n        rest ← rest － 10\n    endwhile\n    return count"
+        },
+        {
+          "type": "text",
+          "text": "解答群"
         }
       ],
       "choices": [
@@ -132,8 +151,8 @@
           "label": "ア",
           "content": [
             {
-              "type": "text",
-              "text": "rest≧0"
+              "type": "code",
+              "text": "rest ≧ 0"
             }
           ]
         },
@@ -142,8 +161,8 @@
           "label": "イ",
           "content": [
             {
-              "type": "text",
-              "text": "rest≧5"
+              "type": "code",
+              "text": "rest ≧ 5"
             }
           ]
         },
@@ -152,8 +171,8 @@
           "label": "ウ",
           "content": [
             {
-              "type": "text",
-              "text": "rest≧10"
+              "type": "code",
+              "text": "rest ≧ 10"
             }
           ]
         },
@@ -162,8 +181,8 @@
           "label": "エ",
           "content": [
             {
-              "type": "text",
-              "text": "rest＞0"
+              "type": "code",
+              "text": "rest ＞ 0"
             }
           ]
         },
@@ -172,8 +191,8 @@
           "label": "オ",
           "content": [
             {
-              "type": "text",
-              "text": "rest＞5"
+              "type": "code",
+              "text": "rest ＞ 5"
             }
           ]
         },
@@ -182,8 +201,8 @@
           "label": "カ",
           "content": [
             {
-              "type": "text",
-              "text": "rest＞10"
+              "type": "code",
+              "text": "rest ＞ 10"
             }
           ]
         }
@@ -205,7 +224,7 @@
         "label": "出典：IPA「令和7年度 基本情報技術者試験 科目B 公開問題」問2／「解答例」問2",
         "answerSource": "IPA 公開解答例",
         "explanationSource": "FE Study作成",
-        "modificationNote": "設問文・プログラム・選択肢をUI向けに短縮・要約しています。原文ではありません。"
+        "modificationNote": "解答群から選ぶ空欄は、画面上「□」で示しています。"
       },
       "examYear": "令和7年度",
       "syllabus": [
@@ -225,7 +244,15 @@
       "prompt": [
         {
           "type": "text",
-          "text": "問3　pushは格納、popは取出しを行う。stackPosは次の格納位置。a,bを選べ。"
+          "text": "問３ 次のプログラム中の a と b に入れる正しい答えの組合せを，解答群の中から選べ。ここで，配列の要素番号は1から始まる。"
+        },
+        {
+          "type": "text",
+          "text": "関数 push は，引数で与えられた整数をスタックに格納する。格納できた場合はtrueを返し，格納できなかった場合はfalseを返す。関数popは，スタックから値を取り出して返す。スタックが空のときは未定義の値を返す。"
+        },
+        {
+          "type": "text",
+          "text": "スタックを，要素数が 4 である大域の整数型の配列 stack，及び次に値を格納する位置を示す大域の変数stackPosで表現する。スタックの初期状態を図に示す。プログラムでは，配列の領域外を参照してはならないものとする。"
         },
         {
           "type": "table",
@@ -247,16 +274,20 @@
             [
               "stackPos",
               "",
-              "↑",
               "",
+              "↑",
               ""
             ]
           ],
-          "caption": "初期状態"
+          "caption": "図 スタックの初期状態。網掛けは未定義。"
         },
         {
           "type": "code",
-          "text": "stackPos←3; stack←{4,3,未定義,未定義}\npush: stack[a]←inputData; stackPos←stackPos+1\npop: stackPos←b; popData←stack[stackPos]"
+          "text": "大域: 整数型: stackPos ← 3\n大域: 整数型の配列: stack ← {4, 3, 未定義の値, 未定義の値}\n\n○論理型: push(整数型: inputData)\n    if (stackPos ≦ stackの要素数)\n        stack[a] ← inputData\n        stackPos ← stackPos ＋ 1\n        return true\n    else\n        return false\n    endif\n\n○整数型: pop()\n    整数型: popData ← 未定義の値\n    if (stackPos ＞ 1)\n        stackPos ← b\n        popData ← stack[stackPos]\n        stack[stackPos] ← 未定義の値\n    endif\n    return popData"
+        },
+        {
+          "type": "text",
+          "text": "解答群"
         }
       ],
       "choices": [
@@ -265,8 +296,8 @@
           "label": "ア",
           "content": [
             {
-              "type": "text",
-              "text": "a=stackPos,b=stackPos+1"
+              "type": "code",
+              "text": "a: stackPos\nb: stackPos ＋ 1"
             }
           ]
         },
@@ -275,8 +306,8 @@
           "label": "イ",
           "content": [
             {
-              "type": "text",
-              "text": "a=stackPos,b=stackPos−1"
+              "type": "code",
+              "text": "a: stackPos\nb: stackPos － 1"
             }
           ]
         },
@@ -285,8 +316,8 @@
           "label": "ウ",
           "content": [
             {
-              "type": "text",
-              "text": "a=stackPos−1,b=stackPos+1"
+              "type": "code",
+              "text": "a: stackPos － 1\nb: stackPos ＋ 1"
             }
           ]
         },
@@ -295,8 +326,8 @@
           "label": "エ",
           "content": [
             {
-              "type": "text",
-              "text": "a=stackPos−1,b=stackPos−1"
+              "type": "code",
+              "text": "a: stackPos － 1\nb: stackPos － 1"
             }
           ]
         }
@@ -316,7 +347,7 @@
         "label": "出典：IPA「令和7年度 基本情報技術者試験 科目B 公開問題」問3／「解答例」問3",
         "answerSource": "IPA 公開解答例",
         "explanationSource": "FE Study作成",
-        "modificationNote": "設問文・プログラム・選択肢をUI向けに短縮・要約し、初期状態図をHTML表に再構成しています。原文ではありません。"
+        "modificationNote": "スタック初期状態の図は、PDFの図を表形式で再構成しています。設問文と疑似言語は原文です。"
       },
       "examYear": "令和7年度",
       "syllabus": [
@@ -336,11 +367,23 @@
       "prompt": [
         {
           "type": "text",
-          "text": "問4　search({\"a\",\"b\",\"a\",\"b\",\"c\",\"a\",\"b\",\"c\"},{\"a\",\"b\",\"c\"})のβ条件が真となる回数。"
+          "text": "問４ 次の記述中の □ に入れる正しい答えを，解答群の中から選べ。ここで，配列の要素番号は1から始まる。"
+        },
+        {
+          "type": "text",
+          "text": "関数searchは，二つの文字型の配列を，それぞれ引数data及びkeyで受け取り，dataから，keyの要素の並びと同じ並びを全て探し，その先頭の要素番号を全て格納した配列を返す。見つからなければ，要素数0の配列を返す。"
+        },
+        {
+          "type": "text",
+          "text": "関数 search を search({\"a\", \"b\", \"a\", \"b\", \"c\", \"a\", \"b\", \"c\"}, {\"a\", \"b\", \"c\"}) として呼び出すと，/*** β ***/の行の条件式が真となる回数は □ 回である。"
         },
         {
           "type": "code",
-          "text": "for i=1..lenData−lenKey+1\n for j=1..lenKey // α\n  if data[i+j−1]=key[j] /** β **/\n   if j=lenKey: result末尾にiを追加\n  else: αの繰返し終了"
+          "text": "/* keyは，要素数1以上の配列である */\n○整数型の配列: search(文字型の配列: data, 文字型の配列: key)\n    整数型: i, j, lenData, lenKey\n    整数型の配列: result ← {} // 要素数0の配列\n    lenData ← dataの要素数\n    lenKey ← keyの要素数\n    /* (lenData － lenKey ＋ 1) が0以下のときは繰返し処理を実行しない */\n    for (i を 1 から (lenData － lenKey ＋ 1) まで 1 ずつ増やす)\n        for (j を 1 から lenKey まで 1 ずつ増やす) // α\n            if (data[i ＋ j － 1] が key[j] と等しい) /*** β ***/\n                if (j が lenKey と等しい)\n                    resultの末尾 に iの値 を追加する\n                endif\n            else\n                αの行から始まる繰返し処理を終了する\n            endif\n        endfor\n    endfor\n    return result"
+        },
+        {
+          "type": "text",
+          "text": "解答群"
         }
       ],
       "choices": [
@@ -349,7 +392,7 @@
           "label": "ア",
           "content": [
             {
-              "type": "text",
+              "type": "code",
               "text": "1"
             }
           ]
@@ -359,7 +402,7 @@
           "label": "イ",
           "content": [
             {
-              "type": "text",
+              "type": "code",
               "text": "2"
             }
           ]
@@ -369,7 +412,7 @@
           "label": "ウ",
           "content": [
             {
-              "type": "text",
+              "type": "code",
               "text": "3"
             }
           ]
@@ -379,7 +422,7 @@
           "label": "エ",
           "content": [
             {
-              "type": "text",
+              "type": "code",
               "text": "4"
             }
           ]
@@ -389,7 +432,7 @@
           "label": "オ",
           "content": [
             {
-              "type": "text",
+              "type": "code",
               "text": "5"
             }
           ]
@@ -399,7 +442,7 @@
           "label": "カ",
           "content": [
             {
-              "type": "text",
+              "type": "code",
               "text": "6"
             }
           ]
@@ -409,7 +452,7 @@
           "label": "キ",
           "content": [
             {
-              "type": "text",
+              "type": "code",
               "text": "7"
             }
           ]
@@ -419,7 +462,7 @@
           "label": "ク",
           "content": [
             {
-              "type": "text",
+              "type": "code",
               "text": "8"
             }
           ]
@@ -429,7 +472,7 @@
           "label": "ケ",
           "content": [
             {
-              "type": "text",
+              "type": "code",
               "text": "9"
             }
           ]
@@ -439,7 +482,7 @@
           "label": "コ",
           "content": [
             {
-              "type": "text",
+              "type": "code",
               "text": "0"
             }
           ]
@@ -466,7 +509,7 @@
         "label": "出典：IPA「令和7年度 基本情報技術者試験 科目B 公開問題」問4／「解答例」問4",
         "answerSource": "IPA 公開解答例",
         "explanationSource": "FE Study作成",
-        "modificationNote": "設問文・プログラム・選択肢をUI向けに短縮・要約しています。原文ではありません。"
+        "modificationNote": "解答群から選ぶ空欄は、画面上「□」で示しています。"
       },
       "examYear": "令和7年度",
       "syllabus": [
@@ -486,53 +529,65 @@
       "prompt": [
         {
           "type": "text",
-          "text": "問5　理論度数表のa,bを選べ。"
+          "text": "問５ 次の記述中の a と b に入れる正しい答えの組合せを，解答群の中から選べ。ここで，配列の要素番号は1から始まる。"
+        },
+        {
+          "type": "text",
+          "text": "予防接種の病気Xに対する予防効果を調査するために集めたデータの集計結果を基に，病気Xにかかるかどうかが，予防接種の有無に影響されないと仮定した場合の人数を計算する。この人数を理論度数という。表 1 に集計結果の例を示し，表 2 に表 1 を基に計算した理論度数を示す。"
+        },
+        {
+          "type": "text",
+          "text": "関数 f は，引数 data で受け取った集計結果を基に計算した理論度数を返す。引数と戻り値は二次元配列で，その行が表の行，その列が表の列に対応する。"
         },
         {
           "type": "table",
           "headers": [
             "",
-            "非罹患",
-            "罹患"
+            "病気Xにかからなかった",
+            "病気Xにかかった"
           ],
           "rows": [
             [
-              "接種",
+              "予防接種を受けた",
               "82",
               "6"
             ],
             [
-              "未接種",
+              "予防接種を受けていない",
               "58",
               "8"
             ]
           ],
-          "caption": "集計結果（人）"
+          "caption": "表1 集計結果の例（単位 人）"
         },
         {
           "type": "table",
           "headers": [
             "",
-            "非罹患",
-            "罹患"
+            "病気Xにかからなかった",
+            "病気Xにかかった"
           ],
           "rows": [
             [
-              "接種",
+              "予防接種を受けた",
               "a",
               ""
             ],
             [
-              "未接種",
+              "予防接種を受けていない",
               "",
               "b"
             ]
           ],
-          "caption": "理論度数"
+          "caption": "表2 表1を基に計算した理論度数。網掛けの部分は表示していない。"
         },
         {
           "type": "code",
-          "text": "result[r,c]←(行rの和)×(列cの和)÷全体和"
+          "text": "○実数型の二次元配列: f(実数型の二次元配列: data)\n    実数型: t ← dataの要素の和\n    整数型: row ← dataの行数\n    整数型: col ← dataの列数\n    実数型の二次元配列: result ← {row行col列の 未定義の値}\n    整数型: r, c\n    for (r を 1 から row まで 1 ずつ増やす)\n        for (c を 1 から col まで 1 ずつ増やす)\n            result[r, c] ← (dataの行番号rの要素の和) ×\n                           (dataの列番号cの要素の和) ÷ t\n        endfor\n    endfor\n    return result"
+        },
+        {
+          "type": "text",
+          "text": "解答群"
         }
       ],
       "choices": [
@@ -541,8 +596,8 @@
           "label": "ア",
           "content": [
             {
-              "type": "text",
-              "text": "44／33"
+              "type": "code",
+              "text": "a: 44  b: 33"
             }
           ]
         },
@@ -551,8 +606,8 @@
           "label": "イ",
           "content": [
             {
-              "type": "text",
-              "text": "58／8"
+              "type": "code",
+              "text": "a: 58  b: 8"
             }
           ]
         },
@@ -561,8 +616,8 @@
           "label": "ウ",
           "content": [
             {
-              "type": "text",
-              "text": "70／7"
+              "type": "code",
+              "text": "a: 70  b: 7"
             }
           ]
         },
@@ -571,8 +626,8 @@
           "label": "エ",
           "content": [
             {
-              "type": "text",
-              "text": "75／2"
+              "type": "code",
+              "text": "a: 75  b: 2"
             }
           ]
         },
@@ -581,8 +636,8 @@
           "label": "オ",
           "content": [
             {
-              "type": "text",
-              "text": "80／6"
+              "type": "code",
+              "text": "a: 80  b: 6"
             }
           ]
         },
@@ -591,8 +646,8 @@
           "label": "カ",
           "content": [
             {
-              "type": "text",
-              "text": "80／8"
+              "type": "code",
+              "text": "a: 80  b: 8"
             }
           ]
         },
@@ -601,8 +656,8 @@
           "label": "キ",
           "content": [
             {
-              "type": "text",
-              "text": "82／6"
+              "type": "code",
+              "text": "a: 82  b: 6"
             }
           ]
         }
@@ -625,7 +680,7 @@
         "label": "出典：IPA「令和7年度 基本情報技術者試験 科目B 公開問題」問5／「解答例」問5",
         "answerSource": "IPA 公開解答例",
         "explanationSource": "FE Study作成",
-        "modificationNote": "設問文・プログラム・選択肢をUI向けに短縮・要約し、表をHTML表として再構成しています。原文ではありません。"
+        "modificationNote": "表1・表2は、PDFの表を画面用のHTML表として再構成しています。設問文と疑似言語は原文です。"
       },
       "examYear": "令和7年度",
       "syllabus": [
@@ -645,33 +700,73 @@
       "prompt": [
         {
           "type": "text",
-          "text": "問6　ファイルサーバは土曜にフル、翌週火・木曜に増分バックアップ。フル復元4時間、増分0.25時間。RPO72時間。金曜正午の障害時に必要な復元時点a1、木曜正午の全消失時の復元時間a2、ICT継続計画書の承認者a3の組合せを選べ。"
+          "text": "問６ A 社は従業員 200 名の電子機器メーカーである。東京に本社があり，新潟に工場がある。"
         },
         {
           "type": "text",
-          "text": "テープは月・火・木曜に交換して耐火金庫保管、1か月分を世代管理する。JIS Q 27001:2023の「事業継続のためのICTの備え」に関する問い。"
+          "text": "A社では，ファイルサーバを図1のように運用している。"
+        },
+        {
+          "type": "text",
+          "text": "・ファイルサーバは本社と工場のサーバルームに設置している。\n・ファイルサーバは，磁気テープを使用してファイルのバックアップを取得している。\n・土曜日の午前 2 時からフルバックアップを取得し，翌週の火曜日と木曜日の午前 2 時から増分バックアップを取得している。\n・情報システム部の担当者は毎週月曜日，火曜日，木曜日の朝 10 時頃，バックアップジョブの実行結果の確認と磁気テープの交換を行い，磁気テープは耐火金庫に保管している。\n・磁気テープには上書きモードでバックアップを取得し，1 か月分の磁気テープを世代管理している。\n・これまで，フルバックアップからのリストアには平均して 4 時間，1 回の増分バックアップからは平均して0.25時間掛かっている。\n・A社はICT継続のための試験を実施しており，ファイルサーバも試験対象である。"
+        },
+        {
+          "type": "text",
+          "text": "注記 事業影響度分析の結果に基づき，ファイルサーバは，72時間の目標復旧時点（RPO）と120時間の目標復旧時間(RTO)が要求事項として定められている。\n図1 A社のファイルサーバの運用"
+        },
+        {
+          "type": "text",
+          "text": "A 社は ISMS 認証を取得しており，最高情報セキュリティ責任者（CISO）を中心に情報セキュリティに取り組み，定期的に，情報セキュリティリスクアセスメントを行っている。今般，ISMS 認証基準が JIS Q 27001:2023 に改正されたことを受け，情報セキュリティリーダーのBさんは，新基準への移行審査に向けて準備することになった。改正によって新たに追加された情報セキュリティ管理策について，B さんは情報システム部の担当者に取組状況を確認し，その評価結果を表1にまとめた。"
         },
         {
           "type": "table",
           "headers": [
             "項番",
-            "回答"
+            "情報セキュリティ管理策",
+            "評価結果"
           ],
           "rows": [
             [
               "1",
-              "復元時点 a1"
+              "（事業継続のための ICT の備え）事業継続の目的及び ICT 継続の要求事項に基づいて，ICT の備えを計画し，実施し，維持し，試験しなければならない。",
+              "実施している"
+            ]
+          ],
+          "caption": "表1 Bさんの評価結果（抜粋）"
+        },
+        {
+          "type": "text",
+          "text": "B さんは，移行審査前の内部監査で，内部監査室から表1 の項番 1 に関するファイルサーバの運用について何点か質問を受け，表2のとおり回答した。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "項番",
+            "Bさんの回答"
+          ],
+          "rows": [
+            [
+              "1",
+              "例えば，金曜日の正午に障害が発生した場合，少なくとも a1 の時点のデータは復元しなければならない。"
             ],
             [
               "2",
-              "復元時間 a2"
+              "例えば，木曜日の正午に障害が発生し，ファイルサーバの全データが消失したとすると，バックアップからのリストアには a2 時間掛かると予想される。"
             ],
             [
               "3",
-              "承認者 a3"
+              "ICT継続の計画書は，a3 が承認している。"
             ]
           ],
-          "caption": "監査回答"
+          "caption": "表2 内部監査室へのBさんの回答（抜粋）"
+        },
+        {
+          "type": "text",
+          "text": "設問 表2 中の a1 ～ a3 に入れる字句の適切な組合せを，a に関する解答群の中から選べ。"
+        },
+        {
+          "type": "text",
+          "text": "aに関する解答群"
         }
       ],
       "choices": [
@@ -680,8 +775,8 @@
           "label": "ア",
           "content": [
             {
-              "type": "text",
-              "text": "月曜正午／4.25／CISO"
+              "type": "code",
+              "text": "a1: 月曜日の正午／a2: 4.25／a3: CISO"
             }
           ]
         },
@@ -690,8 +785,8 @@
           "label": "イ",
           "content": [
             {
-              "type": "text",
-              "text": "月曜正午／4.25／情報システム部担当者"
+              "type": "code",
+              "text": "a1: 月曜日の正午／a2: 4.25／a3: 情報システム部の担当者"
             }
           ]
         },
@@ -700,8 +795,8 @@
           "label": "ウ",
           "content": [
             {
-              "type": "text",
-              "text": "月曜正午／4.25／内部監査室長"
+              "type": "code",
+              "text": "a1: 月曜日の正午／a2: 4.25／a3: 内部監査室長"
             }
           ]
         },
@@ -710,8 +805,8 @@
           "label": "エ",
           "content": [
             {
-              "type": "text",
-              "text": "月曜正午／4.50／CISO"
+              "type": "code",
+              "text": "a1: 月曜日の正午／a2: 4.50／a3: CISO"
             }
           ]
         },
@@ -720,8 +815,8 @@
           "label": "オ",
           "content": [
             {
-              "type": "text",
-              "text": "月曜正午／4.50／情報システム部担当者"
+              "type": "code",
+              "text": "a1: 月曜日の正午／a2: 4.50／a3: 情報システム部の担当者"
             }
           ]
         },
@@ -730,8 +825,8 @@
           "label": "カ",
           "content": [
             {
-              "type": "text",
-              "text": "火曜正午／4.25／情報システム部担当者"
+              "type": "code",
+              "text": "a1: 火曜日の正午／a2: 4.25／a3: 情報システム部の担当者"
             }
           ]
         },
@@ -740,8 +835,8 @@
           "label": "キ",
           "content": [
             {
-              "type": "text",
-              "text": "火曜正午／4.25／内部監査室長"
+              "type": "code",
+              "text": "a1: 火曜日の正午／a2: 4.25／a3: 内部監査室長"
             }
           ]
         },
@@ -750,8 +845,8 @@
           "label": "ク",
           "content": [
             {
-              "type": "text",
-              "text": "火曜正午／4.50／CISO"
+              "type": "code",
+              "text": "a1: 火曜日の正午／a2: 4.50／a3: CISO"
             }
           ]
         },
@@ -760,8 +855,8 @@
           "label": "ケ",
           "content": [
             {
-              "type": "text",
-              "text": "火曜正午／4.50／情報システム部担当者"
+              "type": "code",
+              "text": "a1: 火曜日の正午／a2: 4.50／a3: 情報システム部の担当者"
             }
           ]
         },
@@ -770,8 +865,8 @@
           "label": "コ",
           "content": [
             {
-              "type": "text",
-              "text": "火曜正午／4.50／内部監査室長"
+              "type": "code",
+              "text": "a1: 火曜日の正午／a2: 4.50／a3: 内部監査室長"
             }
           ]
         }
@@ -797,7 +892,7 @@
         "label": "出典：IPA「令和7年度 基本情報技術者試験 科目B 公開問題」問6／「解答例」問6",
         "answerSource": "IPA 公開解答例",
         "explanationSource": "FE Study作成",
-        "modificationNote": "設問文・選択肢をUI向けに短縮・要約し、図表を文章とHTML表に再構成しています。原文ではありません。"
+        "modificationNote": "図1の枠付き箇条書きは、内容を保ってテキストに配置しています。設問文、条件、表の文言は原文です。"
       },
       "examYear": "令和7年度",
       "syllabus": [
